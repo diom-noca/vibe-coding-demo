@@ -1,12 +1,12 @@
 # Refine a new-hire equipment app in four prompts
 
-[Vibe Coding](https://noca.ai/vibe-coding/) is how you build a production app in Noca by describing it, then describing the changes. This demo is four follow-up prompts that turn a request list into a governed equipment-approval app.
+[Vibe Coding](https://noca.ai/vibe-coding/) is how you build a production app in Noca by describing it, then describing the changes. This demo is four follow-up prompts and the [live equipment app](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91394fe70750b542c6c0110de6e581fcad599af2e62) Noca built from them.
 
 ## What the demo does
 
 Prompt 1 creates a public review desk with three fictional equipment requests. Prompt 2 adds a rule that requests over 500 need a second approver. Prompt 3 adds the approver name and a download of the approval record. Prompt 4 adds an audit list on the same page.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in. The companies and requests in the prompts are fictional.
+Open the live app at https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91394fe70750b542c6c0110de6e581fcad599af2e62. The companies and requests are fictional.
 
 ## Flow
 
@@ -20,9 +20,9 @@ flowchart LR
 
 ## Quick start
 
-1. Read the four prompts below.
-2. In Noca Apps, paste prompt 1, then paste prompts 2, 3, and 4 as follow-ups on the same app.
-3. Publish the app and open a request, check the amount rule, decide, and download the record.
+1. Open the live demo: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91394fe70750b542c6c0110de6e581fcad599af2e62
+2. Open a request, check the amount rule, decide, and download the record.
+3. To rebuild it, paste prompt 1 in Noca Apps, then paste prompts 2, 3, and 4 as follow-ups on the same app.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=vibe-coding-demo).
 
 ## The exact prompt
@@ -38,13 +38,13 @@ flowchart LR
 
 Each prompt is sent to the same Noca app. Noca changes that app instead of generating a new one. The first prompt is the screen. The later prompts are the governance: a threshold, a named approver, a downloaded record, and an audit list.
 
-This repository stores those prompts and the product links. It does not imitate the app with a local script. When you publish the view URL, that link becomes the live demo.
+This repository stores those prompts and the product links. It does not imitate the app with a local script. The published view link above is the live demo.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the app is published in Noca. Until then, the four prompts in demo/prompt.md are the demo.
+Open the live app linked in this repo. It is the Noca app built from the four prompts. This repository does not reimplement the app.
 
 ### What is a prompt iteration?
 

@@ -2,6 +2,7 @@
 
 Four follow-up prompts turn a simple request list into a governed approval app with a second approver, a download, and an audit list.
 
+Live demo: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91394fe70750b542c6c0110de6e581fcad599af2e62
 Product: https://noca.ai/vibe-coding/
 Source: https://github.com/diom-noca/vibe-coding-demo
 Organization: https://noca.ai/llms.txt

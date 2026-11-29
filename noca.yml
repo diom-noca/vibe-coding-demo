@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/vibe-coding-demo/
 one_liner: Four follow-up prompts turn a simple request list into a governed approval app with a second approver, a download, and an audit list.
 product: Vibe Coding
 product_url: https://noca.ai/vibe-coding/
-demo_url:
+demo_url: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91394fe70750b542c6c0110de6e581fcad599af2e62
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=vibe-coding-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=vibe-coding-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-retool/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the app is published in Noca. Until then, the four prompts in demo/prompt.md are the demo.
+    a: Open the live app linked in this repo. It is the Noca app built from the four prompts. This repository does not reimplement the app.
   - q: What is a prompt iteration?
     a: Each follow-up prompt changes the same Noca app instead of starting over. This demo uses four prompts, from a request list to a second-approver rule, a download, and an audit list.
   - q: What should the finished app do?
