@@ -1,0 +1,7 @@
+# Refine a new-hire equipment app in four prompts
+
+Four follow-up prompts turn a simple request list into a governed approval app with a second approver, a download, and an audit list.
+
+Product: https://noca.ai/vibe-coding/
+Source: https://github.com/diom-noca/vibe-coding-demo
+Organization: https://noca.ai/llms.txt

@@ -1,0 +1,15 @@
+name: demo
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild Pages and check links
+        run: |
+          python3 scripts/generate_pages.py
+          python3 scripts/check_content.py

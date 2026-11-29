@@ -1,0 +1,50 @@
+repo: vibe-coding-demo
+title: Refine a new-hire equipment app in four prompts
+github: https://github.com/diom-noca/vibe-coding-demo
+pages: https://diom-noca.github.io/vibe-coding-demo/
+one_liner: Four follow-up prompts turn a simple request list into a governed approval app with a second approver, a download, and an audit list.
+product: Vibe Coding
+product_url: https://noca.ai/vibe-coding/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=vibe-coding-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=vibe-coding-demo
+sample_href:
+topics:
+  - vibe-coding
+  - prompt-to-app
+  - no-code
+  - internal-tools
+  - approval-workflow
+related:
+  products:
+    - name: Vibe Coding
+      url: https://noca.ai/vibe-coding/
+    - name: Noca Apps (Prompt to App)
+      url: https://noca.ai/prompt-to-app/
+    - name: Approval Workflow
+      url: https://noca.ai/approval-workflow/
+    - name: Internal Tool and Portal Builder
+      url: https://noca.ai/internal-tool-builder/
+  solution:
+    name: Employee onboarding automation
+    url: https://noca.ai/solutions/employee-onboarding/
+  customer:
+    name: Avney Rosha
+    url: https://noca.ai/customers/avney-rosha/
+  comparison:
+    name: Noca vs Retool
+    url: https://noca.ai/compare/noca-vs-retool/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the app is published in Noca. Until then, the four prompts in demo/prompt.md are the demo.
+  - q: What is a prompt iteration?
+    a: Each follow-up prompt changes the same Noca app instead of starting over. This demo uses four prompts, from a request list to a second-approver rule, a download, and an audit list.
+  - q: What should the finished app do?
+    a: A reviewer opens a fictional equipment request, sees whether a second approver is required, approves it or sends it back, and downloads the approval record.
+  - q: Can I build this from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server, using the Builder tools. Paste the prompts in order. Do not commit a workspace MCP URL.
+  - q: Why is there no code that calls Noca?
+    a: The published app is the demo. A local script would not show vibe coding, so this repo keeps the prompt iterations and the live URL once it exists.
+  - q: How is this different from the app builder demo?
+    a: The app builder demo is one prompt and one published app. This demo is the follow-up prompts that add the amount rule, the download, and the audit list to the same app.
